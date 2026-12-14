@@ -1,8 +1,8 @@
 class Systemless < Formula
   desc "High-level runtime for classic 68k Macintosh applications"
   homepage "https://systemless.org/"
-  url "https://github.com/benletchford/systemless/archive/refs/tags/v0.137.0.tar.gz"
-  sha256 "6b8b8dad6843b083c41bdffec050534d5f67e5d48f46401f008dc5d32644bcd8"
+  url "https://github.com/benletchford/systemless/archive/refs/tags/v0.139.0.tar.gz"
+  sha256 "006ecbb4afcb086d8db1555631078786734d22e82523133aa01ec28fe6da586b"
   license all_of: ["GPL-3.0-or-later", "OFL-1.1"]
   head "https://github.com/benletchford/systemless.git", branch: "master"
 
@@ -12,10 +12,10 @@ class Systemless < Formula
   end
 
   bottle do
-    root_url "https://github.com/benletchford/homebrew-tap/releases/download/systemless-0.137.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "db07c185a0f8cc9e7590e34b9a19397950b2212218967a619627d930391877f4"
-    sha256 cellar: :any_skip_relocation, sequoia:      "e4f8610163954029cd81dcff795d3047ab4261705baac98f999eca4678d35fac"
-    sha256 cellar: :any,                 x86_64_linux: "471b7631be91f69167c38a3602796bc62230672251a95e3441e72db0249f6d26"
+    root_url "https://github.com/benletchford/homebrew-tap/releases/download/systemless-0.139.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "66f19fdbc12aa6fe98d1f8898de3d39222411b7b384079b43c3fa30c6ae0b461"
+    sha256 cellar: :any_skip_relocation, sequoia:      "a6e12988783d7801ecc1cb08f8c1a33878478bba7123db5efc3e0d085e97c0c7"
+    sha256 cellar: :any,                 x86_64_linux: "722cf823820e59235470e3c950b2a8fecd1b5c1fcb22c8f59ec7932ecc12b1cc"
   end
 
   on_linux do
